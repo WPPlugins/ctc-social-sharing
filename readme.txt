@@ -2,15 +2,23 @@
 Contributors: UjW0L
 Tags: block,social-sharing,share
 Requires at least: 5.7.2
-Tested up to: 6.0.0
+Tested up to: 7.2
 Requires PHP: 7.4.9
-Stable tag: 1.0.0
+Stable tag: 2.0.0
 License: GPL V2
 
 Gutenberg block to display post sharing options on socail media
 
 == Description ==
 Plugins lets you share your post on social media sites using gtenberg block. It is gutenberg block spin off of the social bar wordpress plugin 
+
+
+### What's Next
+
+Explore my other WordPress projects:
+- [CTC Gallery 🎨](https://payhip.com/b/MtyGn) - Four different types of Galleries in same plugin.
+- [PicTweak 📸](https://payhip.com/b/wVhLj) - Capture, edit, and upload stunning photos with ease with webcam, all within WordPress.
+- [CT Commerce Lite 🛒](https://wordpress.org/plugins/ctc-lite/) - A block-based eCommerce plugin.
 
 == Installation ==
 
@@ -35,3 +43,8 @@ e.g.
 
 =1.0.0=
 *First Stable version
+
+=2.0.0=
+*JSX Support
+*Whatsapp added
+
